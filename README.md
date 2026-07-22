@@ -1,4 +1,4 @@
-\# Developer Journey
+# Developer Journey
 
 
 
@@ -12,23 +12,23 @@ The goal of this repository is to continuously improve my skills by building pra
 
 
 
-\## Goals
+## Goals
 
 
 
-\- Improve software design and architecture skills
+- Improve software design and architecture skills
 
-\- Practice professional Git workflows
+- Practice professional Git workflows
 
-\- Build applications using C# and .NET
+- Build applications using C# and .NET
 
-\- Improve database design skills
+- Improve database design skills
 
-\- Learn full-stack web development
+- Learn full-stack web development
 
 
 
-\## Technologies
+## Technologies
 
 
 
@@ -36,17 +36,17 @@ Currently learning and using:
 
 
 
-\- C#
+- C#
 
-\- .NET
+- .NET
 
-\- SQL
+- SQL
 
-\- Entity Framework Core
+- Entity Framework Core
 
-\- HTML / CSS
+- HTML / CSS
 
-\- Git
+- Git
 
 
 
@@ -54,21 +54,21 @@ Future topics:
 
 
 
-\- ASP.NET Core
+- ASP.NET Core
 
-\- REST APIs
+- REST APIs
 
-\- JavaScript / TypeScript
+- JavaScript / TypeScript
 
-\- React
+- React
 
-\- Docker
+- Docker
 
-\- Cloud deployment
+- Cloud deployment
 
 
 
-\## Projects
+## Projects
 
 
 
@@ -84,7 +84,7 @@ Future topics:
 
 
 
-\## Long-Term Goal
+## Long-Term Goal
 
 
 
@@ -96,23 +96,23 @@ Planned features:
 
 
 
-\- User accounts
+- User accounts
 
-\- Listings
+- Listings
 
-\- Categories
+- Categories
 
-\- Search
+- Search
 
-\- Image uploads
+- Image uploads
 
-\- Messaging
+- Messaging
 
-\- Administration
+- Administration
 
 
 
-\## License
+## License
 
 
 
